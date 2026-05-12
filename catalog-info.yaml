@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: rh-developer-hub/links-test
+    backstage.io/source-template: template:default/ansible-playbook-aap-template
+  description: New Playbook to test Links
+  links:
+    - icon: dashboard
+      title: Open Ansible project in Ansible Automation Platform
+      url: https://aap-aap.apps.sno.int.apac-tech-lab.net
+  name: links-test
+  tags:
+    - ansible
+    - playbook
+spec:
+  lifecycle: production
+  owner: group:default/default
+  type: playbook-project
